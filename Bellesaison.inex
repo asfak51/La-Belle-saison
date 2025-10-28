@@ -1,0 +1,197 @@
+
+  
+<!-- Header / Hero -->
+<header>
+  <div class="logo">
+    <!-- Simple classic SVG logo you requested -->
+    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+      <defs>
+        <linearGradient id="g" x1="0" x2="1">
+          <stop offset="0" stop-color="#9b2c2c" />
+          <stop offset="1" stop-color="#d9a441" />
+        </linearGradient>
+      </defs>
+      <rect width="200" height="200" rx="28" fill="#fff" />
+      <g transform="translate(24,28)">
+        <path d="M52 6c-15 0-28 12-28 27 0 22 28 44 28 44s28-22 28-44C80 18 67 6 52 6zm0 13a14 14 0 100 28 14 14 0 000-28z" fill="url(#g)"/>
+        <text x="4" y="120" font-family="Georgia, serif" font-size="18" fill="#6b6b6b">La Belle</text>
+        <text x="4" y="138" font-family="Georgia, serif" font-size="18" fill="#6b6b6b">Saison</text>
+      </g>
+    </svg>
+    <div>
+      <h1>La Belle Saison</h1>
+      <div class="tag">Cuisine marocaine • Toulouse</div>
+    </div>
+  </div>
+  <div style="margin-left:auto;text-align:right">
+    <div class="small">Ouvert depuis <strong>7 juin 2004</strong></div>
+    <div style="height:8px"></div>
+    <div class="small">5 Rue du Puits Vert, 31000 Toulouse</div>
+    <div class="phone"><a href="tel:+33561232687">05 61 23 26 87</a></div>
+  </div>
+</header>
+
+<div class="accent-band"></div>
+
+<div class="hero">
+  <div class="hero-card">
+    <h2>Bienvenue — La Belle Saison</h2>
+    <p class="muted">Authentic Moroccan cuisine with warm hospitality. Formule midi ou soir: Entrée + Plat or Plat + Dessert — <strong>22 €</strong></p>
+
+    <section>
+      <div class="section-title"><h2>Horaires</h2></div>
+      <div class="small">Tous les jours</div>
+      <ul class="small">
+        <li>11:30 – 16:00</li>
+        <li>19:00 – 23:30</li>
+      </ul>
+    </section>
+
+    <div class="buttons">
+      <a class="btn" href="tel:+33561232687">Réserver par téléphone</a>
+      <button class="btn secondary" onclick="document.getElementById('reserve').scrollIntoView({behavior:'smooth'})">Réserver en ligne</button>
+    </div>
+
+  </div>
+
+  <aside>
+    <div class="hero-card" style="padding:12px">
+      <h3>Localisation</h3>
+      <!-- Google Maps embed (uses address query). Replace with a Place Embed if you have a Place ID. -->
+      <div class="map">
+        <iframe width="100%" height="100%" frameborder="0" style="border:0"
+          src="https://www.google.com/maps?q=5+Rue+du+Puits+Vert,+31000+Toulouse&output=embed" allowfullscreen aria-hidden></iframe>
+      </div>
+      <div style="height:10px"></div>
+      <div class="small">Facebook: <a href="https://facebook.com/la%20belle%20saison" target="_blank">la belle saison</a></div>
+    </div>
+  </aside>
+</div>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="section-title"><h2>La Carte — En mode photo</h2></div>
+  <p class="small">Chaque plat est présenté en "picture mode". Replace the image URLs with your own photos (e.g. the Google location images) by updating the <code>data-img="..."</code> attributes in the HTML or replacing the <code>background-image</code> inline styles.</p>
+
+  <h3 style="margin-top:16px">Formules</h3>
+  <div class="menu-grid">
+    <div class="card">
+      <div class="photo" style="background-image:url('images/placeholder-formula.jpg')"></div>
+      <div class="meta"><h3>Formule midi / soir</h3><p>Entrée + Plat ou Plat + Dessert — <span class="price">22 €</span></p></div>
+    </div>
+  </div>
+
+  <h3 style="margin-top:18px">Les Entrées (seul 11,90 €)</h3>
+  <div class="menu-grid">
+    <div class="card"><div class="photo" style="background-image:url('images/entree1.jpg')"></div><div class="meta"><h3>Feuilleté de foie gras aux figues</h3><p>Sur son lit de salade — <span class="price">11,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/entree2.jpg')"></div><div class="meta"><h3>Crostini au fromage de chèvre</h3><p>Au sésame et miel — <span class="price">11,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/entree3.jpg')"></div><div class="meta"><h3>Caviar d’aubergines à l’avocat</h3><p>Et saumon fumé — <span class="price">11,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/entree4.jpg')"></div><div class="meta"><h3>Brick d’aubergine</h3><p>Au Bresse bleu et cumin — <span class="price">11,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/entree5.jpg')"></div><div class="meta"><h3>Soupe marocaine parfumée</h3><p>Chaude et parfumée — <span class="price">11,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/entree6.jpg')"></div><div class="meta"><h3>Salade aux noix</h3><p>Fraîcheur et croquant — <span class="price">11,90 €</span></p></div></div>
+  </div>
+
+  <h3 style="margin-top:18px">Les Plats (seul 18,90 €)</h3>
+  <div class="menu-grid">
+    <div class="card"><div class="photo" style="background-image:url('images/plat1.jpg')"></div><div class="meta"><h3>Tajine de souris d’agneau aux fruits</h3><p>Façon Belle Saison — <span class="price">18,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/plat2.jpg')"></div><div class="meta"><h3>Kefta de bœuf</h3><p>Avec son coulis de tomates — <span class="price">18,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/plat3.jpg')"></div><div class="meta"><h3>Émincé de poulet</h3><p>Aux citrons confits et olives — <span class="price">18,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/plat4.jpg')"></div><div class="meta"><h3>Pastilla au poulet</h3><p>Parfumée aux amandes grillées — <span class="price">18,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/plat5.jpg')"></div><div class="meta"><h3>Pastilla végétarienne</h3><p>Délicieuse alternative — <span class="price">18,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/plat6.jpg')"></div><div class="meta"><h3>Couscous (poulet / bœuf)</h3><p>Avec légumes — <span class="price">18,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/plat7.jpg')"></div><div class="meta"><h3>Couscous végétarien</h3><p>Riche et savoureux — <span class="price">18,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/plat8.jpg')"></div><div class="meta"><h3>Entrecôte « Monsieur » 300 g</h3><p>À partager — <span class="price">18,90 €</span></p></div></div>
+  </div>
+
+  <h3 style="margin-top:18px">Les Desserts (seul 7,90 €)</h3>
+  <div class="menu-grid">
+    <div class="card"><div class="photo" style="background-image:url('images/dessert1.jpg')"></div><div class="meta"><h3>Assortiment de pâtisseries orientales</h3><p>Fin et sucré — <span class="price">7,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/dessert2.jpg')"></div><div class="meta"><h3>Moelleux fondant au chocolat</h3><p>Chaud et fondant — <span class="price">7,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/dessert3.jpg')"></div><div class="meta"><h3>Fromage blanc au miel</h3><p>Ou caramel beurre salé — <span class="price">7,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/dessert4.jpg')"></div><div class="meta"><h3>Orange en salade à la cannelle</h3><p>Frais et léger — <span class="price">7,90 €</span></p></div></div>
+  </div>
+
+  <h3 style="margin-top:18px">La Carte des Vins (extraits)</h3>
+  <div class="menu-grid">
+    <div class="card"><div class="photo" style="background-image:url('images/wine1.jpg')"></div><div class="meta"><h3>Vin Marocain « Boulaouane Excellence »</h3><p>75 cl — <span class="price">24,00 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/wine2.jpg')"></div><div class="meta"><h3>Camas Pinot noir</h3><p>75 cl — <span class="price">24,00 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/wine3.jpg')"></div><div class="meta"><h3>Mas du pont</h3><p>75 cl — <span class="price">33,00 €</span></p></div></div>
+  </div>
+
+  <h3 style="margin-top:18px">Boissons & Autres</h3>
+  <div class="menu-grid">
+    <div class="card"><div class="photo" style="background-image:url('images/drink1.jpg')"></div><div class="meta"><h3>Thé à la menthe</h3><p>— <span class="price">2,00 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/drink2.jpg')"></div><div class="meta"><h3>Coca-Cola (33cl)</h3><p>— <span class="price">3,90 €</span></p></div></div>
+    <div class="card"><div class="photo" style="background-image:url('images/drink3.jpg')"></div><div class="meta"><h3>Bière pression 25cl</h3><p>— <span class="price">3,50 €</span></p></div></div>
+  </div>
+
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-title"><h2>Galerie</h2></div>
+  <p class="small">Photos issues de votre fiche Google (remplacez les images ci-dessous par celles de votre emplacement Google si vous le souhaitez).</p>
+  <div class="gallery" id="galleryGrid">
+    <!-- Replace src attributes with images from Google Maps / Photos if available -->
+    <img src="images/gallery1.jpg" alt="Galerie 1" />
+    <img src="images/gallery2.jpg" alt="Galerie 2" />
+    <img src="images/gallery3.jpg" alt="Galerie 3" />
+    <img src="images/gallery4.jpg" alt="Galerie 4" />
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reserve">
+  <div class="section-title"><h2>Réserver une table</h2></div>
+  <p class="small">Vous pouvez appeler au <a href="tel:+33561232687">05 61 23 26 87</a> ou envoyer une demande via le formulaire ci‑dessous.</p>
+
+  <form class="contact" onsubmit="submitReservation(event)">
+    <input type="text" id="name" placeholder="Nom" required />
+    <input type="tel" id="phone" placeholder="Téléphone" required />
+    <input type="date" id="date" required />
+    <input type="time" id="time" required />
+    <input type="number" id="covers" placeholder="Nombre de personnes" required min="1" value="2" />
+    <textarea id="notes" placeholder="Remarques (allergies, anniversaire...)" rows="3"></textarea>
+    <button class="submit" type="submit">Envoyer la demande</button>
+  </form>
+  <div id="reserveResult" class="small" style="margin-top:8px"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-title"><h2>Contact</h2></div>
+  <div style="display:grid;grid-template-columns:1fr 320px;gap:12px;align-items:start">
+    <div>
+      <p class="small">Adresse: 5 Rue du Puits Vert, 31000 Toulouse</p>
+      <p class="small">Téléphone: <a href="tel:+33561232687">05 61 23 26 87</a></p>
+      <p class="small">Facebook: <a href="https://facebook.com/la%20belle%20saison" target="_blank">la belle saison</a></p>
+    </div>
+    <div>
+      <!-- Simple contact form that opens mailto if JS disabled -->
+      <form onsubmit="contactSupport(event)">
+        <input type="text" id="cname" placeholder="Votre nom" required />
+        <input type="email" id="cemail" placeholder="Votre email" required />
+        <textarea id="cmessage" placeholder="Message" rows="3" required></textarea>
+        <button class="submit" type="submit">Envoyer</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <strong>La Belle Saison</strong><div class="small">5 Rue du Puits Vert, 31000 Toulouse • 05 61 23 26 87</div>
+  </div>
+  <div class="small">&copy; <span id="year"></span> La Belle Saison — Tous droits réservés</div>
+</footer>
+
+
+  
+
+  
+
+  
+
+
+
+
